@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ScreenerPro — HR Transformation Proposal</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'Inter',sans-serif}
+    /* PDF-friendly tweaks */
+    @media print{
+      .no-print{display:none}
+      .page-break{page-break-before:always}
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <div class="max-w-6xl mx-auto p-6 space-y-12">
+
+    <!-- Header -->
+    <header class="text-center">
+      <img src="logo.png" alt="ScreenerPro Logo" class="mx-auto mb-4 rounded-md shadow"/>
+      <h1 class="text-5xl font-extrabold text-gray-900">ScreenerPro</h1>
+      <p class="text-xl text-indigo-600 font-medium">AI-powered Talent Acquisition & HR Management</p>
+    </header>
+
+    <!-- Intro -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-4">What is ScreenerPro?</h2>
+      <p class="text-lg text-center text-gray-700">
+        ScreenerPro is an end-to-end HR platform that unifies job descriptions, AI resume screening, analytics,
+        structured interviews, collaboration, employee management, and governance. It helps teams hire faster,
+        fairer, and with measurable ROI.
+      </p>
+    </section>
+
+    <!-- Why Partner -->
+    <section class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">Why Partner with ScreenerPro?</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white text-gray-800 p-6 rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-2">⚡ Accelerated Screening</h3>
+          <p>Automate parsing and shortlisting to cut time-to-hire from weeks to days.</p>
+        </div>
+        <div class="bg-white text-gray-800 p-6 rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-2">📊 Data-Driven Decisions</h3>
+          <p>Objective AI scoring, funnel analytics, DEI metrics, and compensation insights.</p>
+        </div>
+        <div class="bg-white text-gray-800 p-6 rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-2">🔗 Unified Operations</h3>
+          <p>Single platform for sourcing, screening, interviews, offers, and employee lifecycle.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Differentiators -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">Our Core Differentiators</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="text-xl font-semibold text-indigo-700">Integrated HR Ecosystem</h3>
+          <p>Reduce tool sprawl: JDs → screening → interviews → onboarding → performance in one place.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-indigo-700">Augmented Intelligence</h3>
+          <p>Transparent explanations, bias checks, and human-in-the-loop approvals by design.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-indigo-700">Bias Mitigation</h3>
+          <p>Blind screening, fairness audits, skills-based evaluations, and DEI analytics.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-indigo-700">Actionable Insights</h3>
+          <p>Funnel conversion, source ROI, churn prediction, salary benchmarks, and skill gaps.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JD Management -->
+    <section class="bg-gray-50 rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">Intelligent Job Description (JD) Management</h2>
+      <p class="text-center mb-6">Create, optimize, and govern JDs to attract the right talent.</p>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2 text-gray-700">
+        <li><span class="font-semibold">Central Repository:</span> version control, tagging, approvals.</li>
+        <li><span class="font-semibold">AI Optimization:</span> clarity, inclusivity, and bias suggestions.</li>
+        <li><span class="font-semibold">Reusable Templates:</span> consistent brand and requirements across roles.</li>
+      </ul>
+    </section>
+
+    <!-- AI Resume Screener -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">🧠 AI-Powered Resume Screener</h2>
+      <p class="text-center mb-6">Automated parsing, context-aware matching, and candidate recommendations.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <h3 class="text-lg font-semibold text-indigo-700">Parsing</h3>
+          <p>Extract skills, experience, education, and achievements from PDF/DOCX/images.</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-indigo-700">Match Scoring</h3>
+          <p>Semantic JD matching with explain-why highlights and missing-skills map.</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-indigo-700">Recommendations</h3>
+          <p>Alternate-role suggestions and shortlist building with collaboration notes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Public Job Board -->
+    <section class="bg-gray-50 rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">🌐 Public Job Board</h2>
+      <p class="text-center mb-6">A candidate-friendly portal with instant AI feedback.</p>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2">
+        <li>Browse roles, upload resume, see instant compatibility.</li>
+        <li>Auto-issued digital certificates for high-fit applicants.</li>
+        <li>Fewer unqualified applications; better candidate experience.</li>
+      </ul>
+    </section>
+
+    <!-- Hiring Campaign Creator -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">✨ Hiring Campaign Creator</h2>
+      <p class="text-center mb-6">Launch role-based campaigns with goals, channels, and timelines.</p>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2">
+        <li>Define competency matrix, screening rules, and SLAs.</li>
+        <li>Public or invite-only campaigns with tracking links.</li>
+        <li>Live dashboards for applicants, stage movement, and offer rates.</li>
+      </ul>
+    </section>
+
+    <!-- Candidate Portal & Talent Profiles -->
+    <section class="bg-gray-50 rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">👤 Candidate Portal & Talent Profiles</h2>
+      <p class="text-center mb-6">Transparent status for candidates; a 360° profile for hiring teams.</p>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2">
+        <li><span class="font-semibold">Self-service tracking:</span> applications, interviews, outcomes.</li>
+        <li><span class="font-semibold">Talent Profile:</span> consolidated resumes, skills graph, certificates, and interview notes.</li>
+        <li><span class="font-semibold">Verification:</span> employer portal to validate certificates and scores.</li>
+      </ul>
+    </section>
+
+    <!-- HR Analytics & Automation (extended) -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">📊 HR Analytics & Automation</h2>
+      <p class="text-center mb-8">Explore powerful analytics and workflow automations to elevate HR performance.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-gray-50 p-5 rounded-lg border">
+          <h3 class="text-lg font-semibold text-indigo-700">🔮 Predictive Analytics</h3>
+          <p>Forecast headcount demand and attrition to plan hiring proactively and reduce surprises.</p>
+        </div>
+        <div class="bg-gray-50 p-5 rounded-lg border">
+          <h3 class="text-lg font-semibold text-indigo-700">🧩 Skill Gap Analysis</h3>
+          <p>Map current workforce skills vs. role requirements; prioritize training and internal mobility.</p>
+        </div>
+        <div class="bg-gray-50 p-5 rounded-lg border">
+          <h3 class="text-lg font-semibold text-indigo-700">💰 Compensation Benchmarking</h3>
+          <p>Benchmark salaries against market ranges to craft competitive, equitable offers.</p>
+        </div>
+        <div class="bg-gray-50 p-5 rounded-lg border">
+          <h3 class="text-lg font-semibold text-indigo-700">🤝 DEI Analytics</h3>
+          <p>Monitor representation, funnel drop-offs, and fairness metrics to improve diversity outcomes.</p>
+        </div>
+        <div class="bg-gray-50 p-5 rounded-lg border">
+          <h3 class="text-lg font-semibold text-indigo-700">🗓️ Interview Scheduling</h3>
+          <p>Calendar integrations, time-zone handling, panel invites, reminders, and rescheduling workflows.</p>
+        </div>
+        <div class="bg-gray-50 p-5 rounded-lg border">
+          <h3 class="text-lg font-semibold text-indigo-700">📄 Interview Templates</h3>
+          <p>Role-specific kits and scorecards to standardize evaluation and reduce interviewer bias.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collaboration & Workflow -->
+    <section class="bg-gray-50 rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">🤝 Collaboration & Workflow Tools</h2>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2">
+        <li>Role-based dashboards and granular access control.</li>
+        <li>Inline notes, ratings, and @mentions for faster decisions.</li>
+        <li>Files, templates, and approvals in one workspace.</li>
+        <li>Automation triggers for stage moves and notifications.</li>
+      </ul>
+    </section>
+
+    <!-- Interview Management (focused) -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">🎤 Streamlined Interview Management</h2>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2">
+        <li>Structured interview plans with question banks and rubrics.</li>
+        <li>Panel coordination, real-time feedback capture, and de-biasing nudges.</li>
+        <li>Post-interview analytics: reliability, calibration, and time-to-decision.</li>
+      </ul>
+    </section>
+
+    <!-- Employee Management -->
+    <section class="bg-gray-50 rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">👨‍💼 Comprehensive Employee Management</h2>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2">
+        <li>Onboarding & offboarding checklists with compliance.</li>
+        <li>Goals, reviews, and 360° feedback with history.</li>
+        <li>Learning paths, training progress, and certification tracking.</li>
+      </ul>
+    </section>
+
+    <!-- Reporting & Insights -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">📈 Reporting & Insights</h2>
+      <ul class="list-disc list-inside max-w-3xl mx-auto space-y-2">
+        <li>Hiring funnel visualization with bottleneck alerts.</li>
+        <li>Source ROI, cost-per-hire, quality-of-hire dashboards.</li>
+        <li>DEI & fairness reporting with time-series trends.</li>
+        <li>Custom report builder with CSV/PDF export.</li>
+      </ul>
+    </section>
+
+    <!-- Pricing Plans & Packages (Extended) -->
+    <section class="bg-gray-50 rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-extrabold text-center mb-1">💰 Pricing Plans & Packages</h2>
+      <p class="text-center text-gray-600 mb-6">Choose the plan that fits your stage. Annual billing discounts available.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Standard -->
+        <div class="bg-white p-6 rounded-xl shadow border border-gray-200">
+          <h3 class="text-2xl font-semibold text-indigo-700 mb-1">Standard</h3>
+          <p class="text-gray-900 font-bold">₹9,999 / $129 <span class="font-normal text-gray-600">per month</span></p>
+          <p class="text-sm text-gray-600 mb-3">Best for startups & small HR teams.</p>
+          <ul class="list-disc list-inside text-sm text-gray-700 space-y-1 mb-3">
+            <li>AI resume screening (up to 10,000 resumes)</li>
+            <li>AI skill ranking & shortlists</li>
+            <li>Job campaigns & scheduling</li>
+            <li>Interview automation (core)</li>
+            <li>Employee Management (core)</li>
+            <li>Collaboration Hub</li>
+          </ul>
+          <div class="text-xs text-gray-600">
+            <p><span class="font-semibold">Licensing:</span> 5 seats included; additional users optional.</p>
+            <p><span class="font-semibold">Support:</span> Email support (business hours).</p>
+          </div>
+        </div>
+
+        <!-- Premium -->
+        <div class="bg-white p-6 rounded-xl shadow border border-gray-200">
+          <h3 class="text-2xl font-semibold text-indigo-700 mb-1">Premium</h3>
+          <p class="text-gray-900 font-bold">₹24,999 / $299 <span class="font-normal text-gray-600">per month</span></p>
+          <p class="text-sm text-gray-600 mb-3">For scaling teams that need deeper analytics.</p>
+          <ul class="list-disc list-inside text-sm text-gray-700 space-y-1 mb-3">
+            <li>Unlimited resume screening</li>
+            <li>Predictive analytics & churn insights</li>
+            <li>Compensation benchmarking</li>
+            <li>Advanced DEI analytics</li>
+            <li>Advanced collaboration & team management</li>
+            <li>Priority support & light customization</li>
+          </ul>
+          <div class="text-xs text-gray-600">
+            <p><span class="font-semibold">Licensing:</span> 15 seats included; add-ons available.</p>
+            <p><span class="font-semibold">Support:</span> Priority email + chat.</p>
+          </div>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="bg-white p-6 rounded-xl shadow border border-gray-200">
+          <h3 class="text-2xl font-semibold text-indigo-700 mb-1">Enterprise</h3>
+          <p class="text-gray-900 font-bold">₹64,999 / $749 <span class="font-normal text-gray-600">per month</span></p>
+          <p class="text-sm text-gray-600 mb-3">For complex orgs needing scale & control.</p>
+          <ul class="list-disc list-inside text-sm text-gray-700 space-y-1 mb-3">
+            <li>Everything in Premium</li>
+            <li>AI-driven workforce planning</li>
+            <li>Predictive hiring analytics (advanced)</li>
+            <li>White-label customization</li>
+            <li>API integrations with ATS</li>
+            <li>24/7 VIP support</li>
+          </ul>
+          <div class="text-xs text-gray-600">
+            <p><span class="font-semibold">Licensing:</span> Site-wide .</p>
+<p><span class="font-semibold">Support:</span> Dedicated Member.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Pricing meta -->
+      <div class="mt-6 grid grid-cols-1 lg:grid-cols-3 gap-4 text-sm">
+        <div class="bg-white rounded-lg p-4 shadow border">
+          <h4 class="font-semibold text-indigo-700 mb-1">What’s Included</h4>
+          <p>Platform access, feature set listed per plan, security updates, and regular product upgrades.</p>
+        </div>
+        <div class="bg-white rounded-lg p-4 shadow border">
+          <h4 class="font-semibold text-indigo-700 mb-1">Add-ons & Licensing</h4>
+          <p>Additional users, extra storage, premium analytics modules.</p>
+
+        </div>
+        <div class="bg-white rounded-lg p-4 shadow border">
+          <h4 class="font-semibold text-indigo-700 mb-1">Offer Validity</h4>
+          <p>This commercial offer is valid for <span class="font-semibold">30 days</span> from the date of issue unless extended in writing.</p>
+        </div>
+      </div>
+
+      <p class="text-xs text-center mt-4 text-gray-600"> Annual billing discounts available.</p>
+    </section>
+
+    <!-- Terms & Conditions (separate section) -->
+    <section class="bg-white rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-bold text-center mb-6">📄 Terms & Conditions</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-gray-700">
+        <ul class="list-disc list-inside space-y-2">
+          <li><span class="font-semibold">Billing:</span> Monthly or annual pre-payment. Invoices due within 15 days.</li>
+          <li><span class="font-semibold">Refunds:</span> Pro-rated refunds for annual plans within 30 days of renewal; monthly plans non-refundable.</li>
+          <li><span class="font-semibold">Usage Limits:</span> As per plan; overage priced per unit with prior consent.</li>
+          <li><span class="font-semibold">Users/Seats:</span> Additional seats available as add-ons.</li>
+          <li><span class="font-semibold">Support:</span> As stated per plan; Enterprise includes 24/7.</li>
+        </ul>
+        <ul class="list-disc list-inside space-y-2">
+          <li><span class="font-semibold">Data & Privacy:</span> Customer data remains customer property; handled per DPA.</li>
+          <li><span class="font-semibold">Security:</span>role-based access control, audit logs.</li>
+          <li><span class="font-semibold">Availability:</span> Target uptime 99.9% (Enterprise SLA).</li>
+          <li><span class="font-semibold">Termination:</span> Either party may terminate for cause; data export available.</li>
+          <li><span class="font-semibold">Confidentiality:</span>Marketing use only with consent.</li>
+        </ul>
+      </div>
+          </section>
+
+    <section class="bg-gray-50 rounded-xl shadow-lg p-8 text-center">
+  <h2 class="text-3xl font-bold text-gray-900 mb-2">Contact Us</h2>
+  <p class="text-lg">📞 +91 9896817707</p>
+  <p class="text-lg">📧 <a href="mailto:screenerpro.ai@gmail.com" class="text-indigo-600 hover:underline">screenerpro.ai@gmail.com</a></p>
+  
+  <div class="mt-6 space-y-2">
+    <p class="text-lg">
+      🌐 <a href="https://hr.screenerpro.com" target="_blank" class="text-indigo-600 hover:underline">HR Portal</a>
+    </p>
+    <p class="text-lg">
+      🌐 <a href="https://candidate.screenerpro.com" target="_blank" class="text-indigo-600 hover:underline">Candidate Portal</a>
+    </p>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="text-center text-gray-500 mt-4 text-sm">
+      <p>&copy; 2025 ScreenerPro. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
